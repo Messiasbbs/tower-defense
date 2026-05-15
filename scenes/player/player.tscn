@@ -1,0 +1,184 @@
+[gd_scene format=3 uid="uid://b1iwh0rd6u3i4"]
+
+[ext_resource type="Script" uid="uid://cjis3w3efqq1l" path="res://scripts/player/player.gd" id="1_3vyb7"]
+[ext_resource type="PackedScene" uid="uid://dwgxykxr7cjs3" path="res://assets/assetspt/Arma.glb" id="2_g2els"]
+[ext_resource type="PackedScene" uid="uid://csijysvm7muhb" path="res://scenes/playercomponents/shoot_component.tscn" id="3_gmlin"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_u8vuu"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_3vyb7"]
+height = 1.0
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_3vyb7"]
+
+[sub_resource type="Animation" id="Animation_g2els"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Head/Eyes/Camera3D/Arma:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0.5409895, -0.31097078, -0.47963113)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Head/Eyes/Camera3D/Arma:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 3.1415925, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_qhqgy"]
+resource_name = "idle"
+length = 3.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Head/Eyes/Camera3D/Arma:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.35),
+"transitions": PackedFloat32Array(-2, -2),
+"update": 0,
+"values": [Vector3(0.5409895, -0.31097078, -0.47963113), Vector3(0.5409895, -0.33367944, -0.47963113)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Head/Eyes/Camera3D/Arma:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1.35),
+"transitions": PackedFloat32Array(-2, -2),
+"update": 0,
+"values": [Vector3(0, 3.1415925, 0), Vector3(0.13700834, 3.1415925, -2.081811e-08)]
+}
+
+[sub_resource type="Animation" id="Animation_dqkch"]
+resource_name = "run"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Head/Eyes/Camera3D/Arma:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.03333336, 0.27, 0.5, 0.71),
+"transitions": PackedFloat32Array(0.5, 2, 0.5, 2),
+"update": 0,
+"values": [Vector3(0.5409895, -0.31097078, -0.47963113), Vector3(0.5409895, -0.28187656, -0.47963113), Vector3(0.5409895, -0.31097078, -0.47963113), Vector3(0.5409895, -0.34015918, -0.47963113)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Head/Eyes/Camera3D/Arma:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.03333336, 0.27, 0.5, 0.71),
+"transitions": PackedFloat32Array(0.5, 2, 0.5, 2),
+"update": 0,
+"values": [Vector3(-0.016223582, 3.1415925, 2.7520273e-09), Vector3(-0.40436736, 3.1415925, 6.4912705e-08), Vector3(-0.016223582, 3.1415925, 2.7520273e-09), Vector3(0.17818864, 3.1415925, -2.688814e-08)]
+}
+
+[sub_resource type="Animation" id="Animation_gmlin"]
+resource_name = "shoot"
+length = 0.36666667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Head/Eyes/Camera3D/Arma:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.16666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 3.1415925, 0), Vector3(-0.5462882, 3.1415925, 9.18069e-08)]
+}
+
+[sub_resource type="Animation" id="Animation_qlg0r"]
+resource_name = "walk"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Head/Eyes/Camera3D/Arma:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.25, 0.5, 0.75),
+"transitions": PackedFloat32Array(0.5, 2, 0.5, 2),
+"update": 0,
+"values": [Vector3(0.5409895, -0.31097078, -0.47963113), Vector3(0.48815882, -0.27123284, -0.47963113), Vector3(0.5409895, -0.31097078, -0.47963113), Vector3(0.59242725, -0.27372706, -0.47963113)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_dqkch"]
+_data = {
+&"RESET": SubResource("Animation_g2els"),
+&"idle": SubResource("Animation_qhqgy"),
+&"run": SubResource("Animation_dqkch"),
+&"shoot": SubResource("Animation_gmlin"),
+&"walk": SubResource("Animation_qlg0r")
+}
+
+[node name="Player" type="CharacterBody3D" unique_id=1880801412]
+script = ExtResource("1_3vyb7")
+
+[node name="StadingCollisionShape" type="CollisionShape3D" parent="." unique_id=138426243]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("CapsuleShape3D_u8vuu")
+
+[node name="CrouchingCollisionShape" type="CollisionShape3D" parent="." unique_id=1914397560]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.48666644, 0)
+shape = SubResource("CapsuleShape3D_3vyb7")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1337314549]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+mesh = SubResource("CapsuleMesh_3vyb7")
+
+[node name="Head" type="Node3D" parent="." unique_id=412688660]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7, -0.246)
+
+[node name="Eyes" type="Node3D" parent="Head" unique_id=134794293]
+unique_name_in_owner = true
+
+[node name="Camera3D" type="Camera3D" parent="Head/Eyes" unique_id=1129874606]
+unique_name_in_owner = true
+fov = 90.0
+
+[node name="Arma" parent="Head/Eyes/Camera3D" unique_id=585153051 instance=ExtResource("2_g2els")]
+transform = Transform3D(-2.5, 0, 3.7748947e-07, 0, 2.4999993, 0, -3.774895e-07, 0, -2.4999998, 0.5409895, -0.31097078, -0.47963113)
+
+[node name="SpawnBullet" type="Marker3D" parent="Head/Eyes/Camera3D/Arma" unique_id=1200889794]
+transform = Transform3D(-0.39999998, 0, -6.039832e-08, 0, 0.4000001, 0, 6.039833e-08, 0, -0.40000007, 0.0027444959, 0.038817763, 0.13760304)
+
+[node name="StandupCheck" type="RayCast3D" parent="." unique_id=681363864]
+unique_name_in_owner = true
+target_position = Vector3(0, 2, 0)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1869402357]
+unique_name_in_owner = true
+libraries/ = SubResource("AnimationLibrary_dqkch")
+autoplay = &"idle"
+
+[node name="ShootComponent" parent="." unique_id=817319369 node_paths=PackedStringArray("spawn_bullet") instance=ExtResource("3_gmlin")]
+unique_name_in_owner = true
+spawn_bullet = NodePath("../Head/Eyes/Camera3D/Arma/SpawnBullet")

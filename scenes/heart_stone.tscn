@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://cr0jloaf1bryj"]
+
+[ext_resource type="Script" uid="uid://theft5ptwlx4" path="res://scenes/heart_stone.gd" id="1_i0mgi"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_rhgod"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_q033n"]
+
+[node name="HeartStone" type="StaticBody3D" unique_id=377260350]
+script = ExtResource("1_i0mgi")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=310007775]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
+mesh = SubResource("BoxMesh_rhgod")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=422532668]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
+shape = SubResource("BoxShape3D_q033n")
