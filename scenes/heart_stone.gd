@@ -6,3 +6,4 @@ extends StaticBody3D
 func _process(delta: float) -> void:
 
 	rotate_y(deg_to_rad(rotate_speed * delta))
+	rotate_x(deg_to_rad(rotate_speed * delta))

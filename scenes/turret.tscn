@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://4kus468lvp88"]
+
+[ext_resource type="Script" uid="uid://b6ttvqowxkggu" path="res://scripts/turret.gd" id="1_el7wl"]
+[ext_resource type="PackedScene" uid="uid://dxptvlncrs7r8" path="res://assets/assetspt/Torretaglb.glb" id="1_x3mc5"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_el7wl"]
+height = 0.7524414
+radius = 0.30859375
+
+[node name="turret" type="StaticBody3D" unique_id=1091555315]
+script = ExtResource("1_el7wl")
+
+[node name="Torretaglb" parent="." unique_id=83144692 instance=ExtResource("1_x3mc5")]
+unique_name_in_owner = true
+
+[node name="EnemyRaycast" type="RayCast3D" parent="Torretaglb" unique_id=433950149]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0.4792912, 1.1385716)
+target_position = Vector3(0, -6, 0)
+
+[node name="BulletSpawn" type="Marker3D" parent="Torretaglb" unique_id=1421362270]
+unique_name_in_owner = true
+transform = Transform3D(-0.9999653, 0, -0.00832507, 0, 1, 0, 0.00832507, 0, -0.9999653, 0.010557592, 0.52935886, 1.2985736)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=990901948]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.041259766, 0)
+shape = SubResource("CylinderShape3D_el7wl")
